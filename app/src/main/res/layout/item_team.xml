@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp">
+
+    <ImageView
+        android:id="@+id/teamImageView"
+        android:layout_width="77dp"
+        android:layout_height="77dp">
+    </ImageView>
+
+    <TextView
+        android:id="@+id/teamIdView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/teamImageView"
+        android:text="Team ID : ">
+    </TextView>
+
+    <TextView
+        android:id="@+id/teamNameView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/teamImageView"
+        android:text="Team Name : "
+        android:layout_below="@id/teamIdView">
+    </TextView>
+
+    <TextView
+        android:id="@+id/teamCountryView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/teamImageView"
+        android:text="Team Country : "
+        android:layout_below="@id/teamNameView">
+    </TextView>
+
+    <TextView
+        android:id="@+id/teamLeagueView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/teamImageView"
+        android:text="Team League : "
+        android:layout_below="@id/teamCountryView">
+    </TextView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_below="@id/teamImageView"
+        android:layout_marginTop="10dp">
+    </LinearLayout>
+
+</RelativeLayout>

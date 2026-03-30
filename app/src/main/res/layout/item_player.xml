@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:id="@+id/playerImageView"
+        android:layout_width="77dp"
+        android:layout_height="77dp">
+    </ImageView>
+
+    <TextView
+        android:id="@+id/playerIdView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/playerImageView"
+        android:text="Player ID : ">
+    </TextView>
+
+    <TextView
+        android:id="@+id/playerNameView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/playerImageView"
+        android:text="Player Name : "
+        android:layout_below="@id/playerIdView">
+    </TextView>
+
+    <TextView
+        android:id="@+id/playerPositionView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/playerImageView"
+        android:text="Player Position : "
+        android:layout_below="@id/playerNameView">
+    </TextView>
+
+    <TextView
+        android:id="@+id/playerTeamView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_toEndOf="@id/playerImageView"
+        android:text="Player Team : "
+        android:layout_below="@id/playerPositionView">
+    </TextView>
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_below="@id/playerImageView"
+        android:layout_marginTop="10dp">
+    </LinearLayout>
+
+</RelativeLayout>

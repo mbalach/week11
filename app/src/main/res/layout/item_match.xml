@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp">
+
+    <TextView
+        android:id="@+id/matchIdView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="Match ID : ">
+    </TextView>
+
+    <TextView
+        android:id="@+id/matchNameView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="Match Name : "
+        android:layout_below="@id/matchIdView">
+    </TextView>
+
+    <TextView
+        android:id="@+id/homeTeamView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="Home Team Name : "
+        android:layout_below="@id/matchNameView">
+    </TextView>
+
+    <TextView
+        android:id="@+id/awayTeamView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="Away Team Name : "
+        android:layout_below="@id/homeTeamView">
+    </TextView>
+
+    <TextView
+        android:id="@+id/matchScoreView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:text="Score : "
+        android:layout_below="@id/awayTeamView">
+    </TextView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_below="@id/matchScoreView"
+        android:layout_marginTop="10dp">
+    </LinearLayout>
+
+</RelativeLayout>
